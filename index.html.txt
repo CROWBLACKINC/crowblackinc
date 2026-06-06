@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CROWBLACK INC.</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    img {
+      max-width: 280px;
+      width: 70%;
+    }
+  </style>
+</head>
+
+<body>
+  <img src="logo.png" alt="CROWBLACK INC.">
+</body>
+</html>
